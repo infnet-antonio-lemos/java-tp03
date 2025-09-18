@@ -8,7 +8,6 @@ import java.net.URL;
 
 public class ListEntities {
     public static void listAllEntities() {
-        System.out.println("EX 01 - List All Entities");
         String urlString = "https://apichallenges.eviltester.com/sim/entities";
         HttpURLConnection connection = null;
         try {

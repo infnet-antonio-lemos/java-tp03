@@ -8,7 +8,6 @@ import java.net.URL;
 
 public class GetEntitiesById {
     public static void getEntities() {
-        System.out.println("\nEX 02 - Get Entities By ID (1 to 8)");
         for (int id = 1; id <= 8; id++) {
             try {
                 URI uri = new URI("https://apichallenges.eviltester.com/sim/entities/" + id);
